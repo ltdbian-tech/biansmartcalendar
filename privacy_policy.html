@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset='utf-8'><title>Smart Calendar Privacy Policy</title><meta name='viewport' content='width=device-width,initial-scale=1'><style>body{font-family:system-ui,Arial,sans-serif;max-width:900px;margin:40px auto;line-height:1.6;padding:0 16px;color:#111}h1{font-size:1.9rem;margin-bottom:.2rem}h2{margin-top:1.4rem;font-size:1.2rem}p,li{font-size:1rem}ul{margin-left:1.2em}.summary{background:#f4f6fb;border:1px solid #dde3f0;border-radius:10px;padding:12px 18px}footer{margin-top:40px;font-size:.9rem;color:#666}a{color:#0a84ff;text-decoration:none}a:hover{text-decoration:underline}</style></head><body>
 <h1>Smart Calendar Privacy Policy</h1>
-<p>Effective date: 2026-11-29</p>
+<p>Effective date: 2026-11-30</p>
 <p>Smart Calendar ("we", "our", "the App") is developed and published by LTD Bian Tech. This Privacy Policy explains how the App accesses, uses, stores, shares and protects information when you install and use it. Smart Calendar is designed to work on your device. We do not sell your personal information, and we do not use it for advertising.</p>
 
 <div class="summary">
@@ -86,7 +86,7 @@
 <h2>Data Retention and Deletion</h2>
 <ul>
 <li>Your data stays on your device until you delete it in the App, clear the App's data, or uninstall it.</li>
-<li>Android's automatic cloud backup is turned off for the App. The only backups are files you create yourself with Backup or Export in Settings, stored wherever you choose. You can protect a backup with a password: the App then encrypts the file on your device (AES-256) before saving it, and only that password opens it. The password is never stored or sent anywhere, so a forgotten password cannot be recovered. A backup without a password includes your Wallet items, with their codes, card numbers and PINs (but not their photos), as plain text, so keep it somewhere private; the App reminds you of this when it makes one.</li>
+<li>Android's automatic cloud backup is turned off for the App. The only backups are files you create yourself with Backup or Export in Settings, stored wherever you choose. You can protect a backup with a password: the App then encrypts the file on your device (AES-256) before saving it, and only that password opens it. The password must be at least 12 characters and not a common one, and the App can suggest a passphrase of nine random words for you. The App turns the password into the key with Argon2id, which is built to make every guess slow and memory-hungry, so trying passwords one after another takes far longer. The password is never stored or sent anywhere, so a forgotten password cannot be recovered. A backup without a password includes your Wallet items, with their codes, card numbers and PINs (but not their photos), as plain text, so keep it somewhere private; the App reminds you of this when it makes one.</li>
 <li>Uninstalling removes the App's own data, but not events in your device calendar, including copies the App made there; delete those in your calendar app.</li>
 <li>We hold no copy of your data. If you email us, we keep that correspondence only as long as needed to respond, and delete it on request.</li>
 </ul>
@@ -105,6 +105,7 @@
 <h2>Security</h2>
 <ul>
 <li>Your data is kept in the App's private storage, which other apps cannot read, and is protected by your device's encryption and screen lock.</li>
+<li>Wallet codes, card numbers and PINs are also encrypted (AES-256) with a key kept in your phone's secure key storage (the Android Keystore), which is designed so the key cannot be copied off the phone. You can turn on a Wallet lock in Settings, so the Wallet asks for your fingerprint, face or screen lock before it opens. Android checks these itself; the App never receives your fingerprint, face or screen lock.</li>
 <li>All network connections use HTTPS; unencrypted connections are disabled.</li>
 <li>The App never asks for account passwords; calendar access goes through Android's permissions.</li>
 <li>Reminder and alarm titles follow your phone's setting for hiding sensitive content on the lock screen.</li>
@@ -117,10 +118,10 @@
 <p>We think you should know what is at stake if something fails, not only how it is prevented:</p>
 <ul>
 <li><strong>A breach on our side cannot expose your data.</strong> There is no server and no account, so there is nothing of yours for us to lose.</li>
-<li><strong>Your phone is where the risk is.</strong> Someone holding your phone unlocked, or harmful software that has taken full control of it, could see what is stored in the App, as with any app. Wallet codes, card numbers and PINs are protected by your phone's screen lock and encryption, not by a separate password.</li>
+<li><strong>Your phone is where the risk is.</strong> Someone holding your phone unlocked, or harmful software that has taken full control of it, could see what is stored in the App, as with any app. Wallet codes, card numbers and PINs are encrypted with a key that stays on your phone, and the optional Wallet lock asks for your fingerprint, face or screen lock first, but both rely on the phone itself being safe.</li>
 <li><strong>Protect your backups.</strong> A backup protected with a password is encrypted on your device and can only be opened with that password. A backup without one is plain text and contains your data, including Wallet codes and PINs. Keep backups somewhere only you can reach.</li>
 <li><strong>What you share is out of our hands.</strong> Once you send a schedule or an event, the person or app you sent it to has a copy.</li>
-<li><strong>No cloud backup.</strong> The App's data is excluded from Android's cloud backup. When you move to a new phone with Android's phone-to-phone transfer, Android may copy it directly to the new phone.</li>
+<li><strong>No cloud backup.</strong> The App's data is excluded from Android's cloud backup. When you move to a new phone with Android's phone-to-phone transfer, Android may copy it directly to the new phone. Wallet codes, card numbers and PINs can't be opened after such a transfer, because their key stays on the old phone; move them with a backup file instead.</li>
 </ul>
 <p>No app can promise perfect security, and we will not pretend to. We keep the App small and offline first, test it for weaknesses, and fix problems as soon as we know of them. If you find a security problem, please tell us using Settings &gt; Help &gt; Report a problem, or at the contact below.</p>
 
@@ -147,5 +148,5 @@
 
 <h2>Contact</h2>
 <p>For questions, concerns or privacy requests, contact: <a href="mailto:ltdbiantech@gmail.com">ltdbiantech@gmail.com</a></p>
-<footer>Last updated: 2026-11-29 · LTD Bian Tech</footer>
+<footer>Last updated: 2026-11-30 · LTD Bian Tech</footer>
 </body></html>
